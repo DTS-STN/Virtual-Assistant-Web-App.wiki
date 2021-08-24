@@ -1,4 +1,4 @@
-# [ Title of Design Doc ]
+# Virtual Assistant Services
 
 status of design doc:
 ![draft status](https://img.shields.io/badge/Status-Draft-red)
@@ -55,7 +55,7 @@ Milestone 3 - On front-end initial load, call the Services [July 26th, 2021]
 
 ## Existing Solution 
 
-![Services Diagram](https://app.diagrams.net/?libs=general;flowchart;bpmn&src=about#G1DoskO0KtppbFDgOrvttOYLxb1fQYrqJq)
+[[/documentation/VA-Services.svg|test]]
 
 ## Proposed Solution 
 

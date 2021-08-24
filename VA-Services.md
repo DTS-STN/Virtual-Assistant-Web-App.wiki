@@ -55,7 +55,7 @@ Milestone 3 - On front-end initial load, call the Services [July 26th, 2021]
 
 ## Existing Solution 
 
-![VA-services](documentation/VA-Services.svg)
+![VA-services](https://raw.githubusercontent.com/DTS-STN/Virtual-Assistant-Web-App/main/documentation/VA-Services.svg)
 
 ## Proposed Solution 
 

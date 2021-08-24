@@ -46,11 +46,9 @@ What are the high level checkpoints and when do we want to achieve them
 `Start Date: July 24th, 2021`
 
 ```
-Milestone 1 - First Successful Connection (console logs) July 24th, 2021
-Milestone 2 - Connecting Vuex and Services July 25th, 2021
+Milestone 1 - First Successful Connection (console logs) [July 24th, 2021]
+Milestone 2 - Connecting Vuex and Services [July 25th, 2021]
 Milestone 3 - On front-end initial load, call the Services [July 26th, 2021]
-.
-.
 ```
 
 `End Date: N/A`

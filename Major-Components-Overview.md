@@ -16,25 +16,43 @@ This is a brief description and overview of what the major components of this pr
 
 * describe what the major components do and how they relate to each other
 * describe how the component file structure is organized
-* most importantly, give new contributors enough information to get started with the project
+* overall, give new contributors enough information to get started with the project
 
 ### Non-Goals 
 
-* give lots of minute details for how this project is built
+* give lots of minute details — enough to get started, but not much more
 
 ## File Structure
 
 ### Components
-We use an "atomic" file structure within this project, where bigger and more complex components that include child components get separated from the simpler/smaller components. Atoms are generally comprised of a handful of native HTML components, maybe some JS, and are on the smaller side. Molecules generally have some atoms in them and have some JS logic attached, while Organisms will make up most of the content and handle lots of JS logic. These components are organised accordingly.
+We use an "atomic" file structure within this project, where bigger and more complex components that include child components get separated from the simpler/smaller components as follows: 
+* Atoms are generally comprised of a handful of native HTML components and maybe have basic JS logic
+* Molecules generally have some atoms in them and have some more advanced JS logic attached
+* Organisms will make up most of the content, handle lots of JS logic, and have both molecules and atoms as children
 
 ### Tests
-Jest unit tests for components are in the \_\_tests\_\_ folder, and are organized in an atomic structure mirroring that of the actual components. We are also using [vue-test-utils](https://next.vue-test-utils.vuejs.org/guide/) for the unit tests.
-Cypress end-t0-end tests are located in the cypress/integration folder. We have only added basic tests so far, so they do not have any more specific folders.
+Jest unit tests for components are in the \_\_tests\_\_ folder, and are organized in a structure mirroring that of the src directory that is tested e.g. \_\_tests\_\_/components/atoms holds tests for the components in the src/components/atoms directory. We are also using [vue-test-utils](https://next.vue-test-utils.vuejs.org/guide/) for the unit tests.  
+Cypress end-t0-end tests are located in the cypress/integration directory. We have only added basic tests so far, so they do not have a more elaborate folder structure.
+
+### i18n
+Translation keys are located in src/locales.
+
+### Vuex
+The src/store directory holds all the Vuex store information. These are subdivided into modules that relate to their respective components.
 
 ## Major Components
 
-### MessagesContainer
+### Inbox
+This component contains a number of InboxItems that, when clicked, leads to content that is viewed within the MessagesContainer (see below). Each InboxItem contains the name of the sender, a preview of the latest message and a blue dot to indicate a message is unread or the date the last message was sent. 
 
-### Conversation Window
+### MessagesContainer
+This component contains either the ConversationWindow, the MessageList, or the ConversationLoading components, based on what InboxItem is selected and if the application is still loading. It also contains the Inbox component. This acts as a wrapper for the main content, to avoid code repetition, to handle logic between the Inbox and ConversationWindow/MessageList, and to ensure that the structure of the main content is maintained. To use an analogy, this is the "skeleton" that maintains the form of the "meat" of the application.
+
+### ConversationWindow
 
 ### MessageList
+
+## Additional Notes
+
+### Magic Numbers 
+The site changes to the desktop view at **640** px viewport width. This number is used in some places when checking if the site is in mobile or desktop view.

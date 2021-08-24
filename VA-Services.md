@@ -55,7 +55,7 @@ Milestone 3 - On front-end initial load, call the Services [July 26th, 2021]
 
 ## Existing Solution 
 
-
+![Services Diagram](https://app.diagrams.net/?libs=general;flowchart;bpmn&src=about#G1DoskO0KtppbFDgOrvttOYLxb1fQYrqJq)
 
 ## Proposed Solution 
 

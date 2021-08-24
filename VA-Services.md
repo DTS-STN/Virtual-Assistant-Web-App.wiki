@@ -55,7 +55,7 @@ Milestone 3 - On front-end initial load, call the Services [July 26th, 2021]
 
 ## Existing Solution 
 
-If there is an existing solution what is it, why does it need to be changed ( maybe illustrate problems through a diagram ) ... link to the old design doc if necessary 
+
 
 ## Proposed Solution 
 

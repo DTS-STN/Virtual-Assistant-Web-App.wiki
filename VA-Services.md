@@ -1,12 +1,9 @@
 # Virtual Assistant Services
 
 status of design doc:
-![draft status](https://img.shields.io/badge/Status-Draft-red)
 ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)
-![finalized status](https://img.shields.io/badge/Status-Finalized-green)
-![archived](https://img.shields.io/badge/Status-Archived-lightgrey)
 
-Authors: Benoit Clouter
+Authors: Benoit Cloutier
 
 Reviewers: [Name of who reviewed this Design Doc and when]
 
@@ -57,25 +54,20 @@ Milestone 3 - On front-end initial load, call the Services [July 26th, 2021]
 
 ![VA-services](https://raw.githubusercontent.com/DTS-STN/Virtual-Assistant-Web-App/main/documentation/VA-Services.svg)
 
-## Proposed Solution 
-
-Technical Architecture section... describe in technical details the new solution and how it will solve the outline problems. Be detailed here... diagrams are always an asset. A developer should be able to read this section and understand what they need to do while you not being there
-
 ## Testability, Monitoring and Alerting 
 
-How will this solution be tested, once in production how will things be supported and how alerts will be sent out when things go wrong
+All tests for the services are handled in our Vuex stores (`__tests__/store/modules`). The reason being is because the services will only send back data or an error. There are no other possibilities. Depending on what the Vuex store receives, it can create what ever needs to exists so that the front-end does not crash. 
 
 ## Additional Impacts
  
 examples:
-* Will this require an increase resources ( Devs, DevOps ect )
-* Any security implications ? 
-* Does this need to be communicated in any way to effected stakeholders ? 
+* To connect to an external source, in the case of the chat-bot, we are using secret keys. This needs to be secured in an `.env` file.
+* Anything else?
 
 
 ## Open Questions 
 
-Any open questions that can't be currently addressed
+More of a statement: please edit this file as you see fit. 
 
 
  

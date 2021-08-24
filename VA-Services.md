@@ -55,7 +55,7 @@ Milestone 3 - On front-end initial load, call the Services [July 26th, 2021]
 
 ## Existing Solution 
 
-[[/documentation/VA-Services.svg|test]]
+![VA-services](documentation/VA-Services.svg)
 
 ## Proposed Solution 
 

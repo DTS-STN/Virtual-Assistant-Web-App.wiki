@@ -43,17 +43,17 @@ The same will apply to a future email service.
 
 What are the high level checkpoints and when do we want to achieve them 
 
-`Start Date: [ some date ]`
+`Start Date: July 24th, 2021`
 
 ```
-Milestone 1 - [ goal ] [date]
-Milestone 2 - [ goal ] [date]
-.
+Milestone 1 - First Successful Connection (console logs) July 24th, 2021
+Milestone 2 - Connecting Vuex and Services July 25th, 2021
+Milestone 3 - On front-end initial load, call the Services [July 26th, 2021]
 .
 .
 ```
 
-`End Date: [ some date ]`
+`End Date: N/A`
 
 ## Existing Solution 
 

@@ -10,7 +10,7 @@ Reviewers: [Name of who reviewed this Design Doc and when]
 
 ## Overview  
 
-To keep track of what is happening in the front-end, like keeping track of the conversation, we need to use a state management tool. Luckily, Vue has built a state management tool called [Vuex](https://vuex.vuejs.org/). In addition, we also use this to keep track and modify inbox items.
+To keep track of what is happening in the front-end, like keeping track of the conversation, we need to use a state management tool. Luckily, Vue has built a state management tool called [Vuex](https://vuex.vuejs.org/). Currently we are using Vuex 4. In addition, we also use this to keep track and modify inbox items.
 
 Essentially, Vuex has four main stages: Actions, Mutations, getters and the state itself. How to use Vuex is very simple. The components dispatches (fancy word for calling) actions. These actions can not change the state and their soul is to commit, (another fancy word for calling), mutations. As you might of guessed it by the name, mutators are the only ones allowed to mutate (modify) the state. Finally, getters are a more efficient way to access the state from anywhere in the application.
 
@@ -21,7 +21,8 @@ See image below for visualisation of the workflow.
 ![Vuex Store](https://raw.githubusercontent.com/DTS-STN/Virtual-Assistant-Web-App/main/documentation/vuex.png)
 
 
-One last thing to point out is that a Vue application can have more than one State and each state can be seperated in different files called modules. In Virtual Assistant, they are in 
+One last thing to point out is that a Vue application can have more than one State and each state can be separated in different files called modules. In Virtual Assistant, they are in `src/store/modules`.
+
 ## Context
 
 Vuex allows the application to use state across all components with simple calls. This has a major long-term benefit and permits for great scalability. In addition, Vuex provides this single source of truth which entails to better readability, testability and maintainability. 
@@ -38,41 +39,33 @@ Currently, our main priority is to keep each module and Vuex stages clear and si
 
 What are the high level checkpoints and when do we want to achieve them 
 
-`Start Date: [ some date ]`
+`Start Date: [Jun 15th, 2021]`
 
 ```
-Milestone 1 - [ goal ] [date]
-Milestone 2 - [ goal ] [date]
-.
-.
+Milestone 1 - [ Setting up Vuex chat messages state ] [Jun 15th, 2021]
+Milestone 2 - [ Setting up Vuex Modules ] [Jun 17th, 2021]
+Milestone 3 - [ Setting up Vuex inbox state ] [Jun 17th, 2021]
+Milestone 4 - [ Setting up Vuex emails state ] [Jun 22nd, 2021]
+Milestone 5 - [ Implementing basic Vuex tests ] [July 27th, 2021]
 .
 ```
 
-`End Date: [ some date ]`
-
-## Existing Solution 
-
-If there is an existing solution what is it, why does it need to be changed ( maybe illustrate problems through a diagram ) ... link to the old design doc if necessary 
-
-## Proposed Solution 
-
-Technical Architecture section... describe in technical details the new solution and how it will solve the outline problems. Be detailed here... diagrams are always an asset. A developer should be able to read this section and understand what they need to do while you not being there
+`End Date: [ N/A ]`
 
 ## Testability, Monitoring and Alerting 
 
-How will this solution be tested, once in production how will things be supported and how alerts will be sent out when things go wrong
+All Vuex tests are located under `__tests__/store/modules`. Vuex is very easy to test since each functions have a single purpose. In addition, we can use (JEST Mocks)[https://jestjs.io/docs/mock-functions] to fake a state and use it for testing purposes only. 
 
 ## Additional Impacts
  
-examples:
-* Will this require an increase resources ( Devs, DevOps ect )
-* Any security implications ? 
-* Does this need to be communicated in any way to effected stakeholders ? 
+* Vuex takes a little bit of time to wrap your head around. On the upside, there is a multitude of resources online to learn it.
+
+Feel free to add any! 
 
 
 ## Open Questions 
 
-Any open questions that can't be currently addressed
+Please edit this document as you see fit.
 
 
  

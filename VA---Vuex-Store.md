@@ -12,6 +12,7 @@ Reviewers: [Name of who reviewed this Design Doc and when]
 
 High level summary describing what this design doc entails. Should inform the reader whether its useful for them or not... 3 paragraphs max
 
+![Vuex Store](https://raw.githubusercontent.com/DTS-STN/Virtual-Assistant-Web-App/main/documentation/vuex.png)
 
 ## Context
 

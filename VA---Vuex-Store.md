@@ -14,27 +14,25 @@ To keep track of what is happening in the front-end, like keeping track of the c
 
 Essentially, Vuex has four main stages: Actions, Mutations, getters and the state itself. How to use Vuex is very simple. The components dispatches (fancy word for calling) actions. These actions can not change the state and their soul is to commit, (another fancy word for calling), mutations. As you might of guessed it by the name, mutators are the only ones allowed to mutate (modify) the state. Finally, getters are a more efficient way to access the state from anywhere in the application.
 
-For example, on first load of the virtual Assistant, the home page dispatches an action to populate the chat messages like this: `store.dispatch("emails/initializeMailObject");` This action calls our backend API and receives data to then be committed to a mutator. the mutator receives this data and populates the state with it. Once the state populated, children components of `home.vue` can access the filled stated with getters like so: `store.getters["chatMessages/getChatMessageByIdOrderedByMessagesDate"]`.
+For example, on first load of the Virtual Assistant, the home page dispatches an action to populate the chat messages like this: `store.dispatch("emails/initializeMailObject");` This action calls our backend API and receives data to then be committed to a mutator. the mutator receives this data and populates the state with it. Once the state populated, children components of `home.vue` can access the filled stated with getters like so: `store.getters["chatMessages/getChatMessageByIdOrderedByMessagesDate"]`.
 
 See image below for visualisation of the workflow.
 
 ![Vuex Store](https://raw.githubusercontent.com/DTS-STN/Virtual-Assistant-Web-App/main/documentation/vuex.png)
 
+
+One last thing to point out is that a Vue application can have more than one State and each state can be seperated in different files called modules. In Virtual Assistant, they are in 
 ## Context
 
-A description of the problem trying to be solved. This is a good place to include the related user story and explain why this solution is necessary
+Vuex allows the application to use state across all components with simple calls. This has a major long-term benefit and permits for great scalability. In addition, Vuex provides this single source of truth which entails to better readability, testability and maintainability. 
 
 ## Goals and Non-Goals 
 
 ### Goals 
 
-* describe the desired user impacts of the solution and what you want it to achieve from different user perspectives
-* describe how you will measure success
+Our main goal was to set up Vuex prior to starting Virtual Assistant since Vuex require some boilerplate. Once the components could access Vuex, this was deemed successful.
 
-### Non-Goals 
-
-* describe what this solution is not trying to achieve and what will not be fixed or implemented by this solution 
-
+Currently, our main priority is to keep each module and Vuex stages clear and simple.
 
 ## Milestones 
 

@@ -6,22 +6,22 @@ status of design doc:
 
 Authors: Benoit Cloutier
 
-Reviewers: [Name of who reviewed this Design Doc and when]
+Reviewers: Tisham Islam started reviewing this on 2021/08/25
 
 ## Overview  
 
-In order to get information from an external source, the Virtual Assistant needs a way to demand it somewhere else. This code is located in our `services` folder because it acts as a service.
+In order to get information from an external source, the Virtual Assistant needs a way to access it somewhere in our code. This can be done through a "service" that sends/receives information to/from the external source. These services are located in our `src/services` directory.
 
 As of now, there are two services needed:
-1. The chat-bot itself and;
-2. The emails received (Job Banks as a placeholder for now)
+1. The chat-bot itself, in the `chatMessages.js` service file and;
+2. The emails received (Job Banks as a placeholder for now), in the `emails.js` service file 
 
 For now, the emails are generated from a fake endpoint in our `public/data/(en|fr)/emails`. As for the bot, it is using an external source with DirectLine.js.
 
 
 ## Context
 
-The Virtual Assistant is here to act as a "front door" for the service provided. In other words, the front-end should be decoupled from the back-end. So, no matter how the back-end changes, it should not affect the front-end. For this reason, the back-end is in a completely different location. As such, we need a way to call the back end to create a connection to then exchange messages with the bot.
+The Virtual Assistant is here to act as a "front door" for the service provided. In other words, the front-end should be decoupled from the back-end. So, no matter how the back-end changes, it should not affect the front-end. For this reason, the back-end is in a completely different location. As such, we need a way to call the back-end to create a connection to then exchange messages with the bot.
 
 The same will apply to a future email service.
 
@@ -57,7 +57,7 @@ Milestone 3 - On front-end initial load, call the Services [July 26th, 2021]
 
 ## Testability, Monitoring and Alerting 
 
-All tests for the services are handled in our Vuex stores (`__tests__/store/modules`). The reason being is because the services will only send back data or an error. There are no other possibilities. Depending on what the Vuex store receives, it can create what ever needs to exists so that the front-end does not crash. 
+All tests for the services are handled in our Vuex stores (`__tests__/store/modules`). The reason is that the services will only send back data or an error — there are no other possibilities. Depending on what the Vuex store receives, it will generate data in a way that the front-end does not crash. As such, the services don't need to be tested directly. 
 
 ## Additional Impacts
  

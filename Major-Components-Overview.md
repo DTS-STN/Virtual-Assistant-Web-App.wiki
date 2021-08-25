@@ -77,7 +77,7 @@ This component makes use of the emails store module.
 The site changes to the desktop view at **640** px viewport width. This number is used in some places when checking if the site is in mobile or desktop view.
 
 ### CSS/Styling
-For the most part, we try to focus 100% on styling with [Tailwind](https://tailwindcss.com/)
+For the most part, we try to focus 100% on styling with [Tailwind](https://tailwindcss.com/).
 
 
 ## Open Questions 

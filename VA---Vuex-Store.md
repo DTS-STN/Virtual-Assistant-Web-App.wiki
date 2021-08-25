@@ -10,8 +10,7 @@ Reviewers: [Name of who reviewed this Design Doc and when]
 
 ## Overview  
 
-High level summary describing what this design doc entails. Should inform the reader whether its useful for them or not... 3 paragraphs max
-
+To keep track of what is happening in the front-end, like keeping track of teh conversation, we need to use a state management tool. Luckily, Vue has built a state management tool called [Vuex](https://vuex.vuejs.org/).
 ![Vuex Store](https://raw.githubusercontent.com/DTS-STN/Virtual-Assistant-Web-App/main/documentation/vuex.png)
 
 ## Context

@@ -8,7 +8,16 @@ Reviewers: TBD [Name of who reviewed this Design Doc and when]
 
 ## Overview  
 
-This is a brief description and overview of what the major components of this project are and how they behave, explanations for the file structure, etc. This is aimed towards people who are not familiar with this application. This doc's main portions will be separated into two pieces: File Structure and Components.
+This is a brief description and overview of what the major components of this project are and how they behave, explanations for the file structure, etc. This is aimed towards people who are not familiar with this application, but are familiar with web development. This doc's main portions will be separated into two pieces: File Structure and Components.
+The main components of our application are as follows: 
+* ConversationWindow
+* MessageList
+* MessagesContainer
+* Inbox
+
+## Context
+
+Components are essential for developing large applications as it allows for the app to be split into smaller parts that can be reused and maintained individually. Understanding how these components work together is necessary to understand and develop the greater application.
 
 ## Goals and Non-Goals 
 
@@ -21,6 +30,11 @@ This is a brief description and overview of what the major components of this pr
 ### Non-Goals 
 
 * give lots of minute details — enough to get started, but not much more
+* explain what components are
+
+## Testability, Monitoring and Alerting 
+
+This is tested using Jest, vue-test-utils and Cypress. We use Github actions to make sure that each PR passes these tests so that they don't break the app if they're merged and if we didn't notice the mistake when we approve the PR. 
 
 ## File Structure
 
@@ -38,7 +52,7 @@ Cypress end-t0-end tests are located in the cypress/integration directory. We ha
 Translation keys are located in src/locales.
 
 ### Vuex
-The src/store directory holds all the Vuex store information. These are subdivided into modules that relate to their respective components.
+The src/store directory holds all the Vuex store information. These are subdivided into modules that relate to their respective components (e.g. emails module relates to MessageList component).
 
 ## Major Components
 

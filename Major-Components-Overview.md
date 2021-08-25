@@ -4,7 +4,7 @@
 
 Authors: Tisham Islam
 
-Reviewers: TBD [Name of who reviewed this Design Doc and when]
+Reviewers: Benoit Cloutier,
 
 ## Overview  
 

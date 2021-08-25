@@ -10,7 +10,14 @@ Reviewers: [Name of who reviewed this Design Doc and when]
 
 ## Overview  
 
-To keep track of what is happening in the front-end, like keeping track of teh conversation, we need to use a state management tool. Luckily, Vue has built a state management tool called [Vuex](https://vuex.vuejs.org/).
+To keep track of what is happening in the front-end, like keeping track of the conversation, we need to use a state management tool. Luckily, Vue has built a state management tool called [Vuex](https://vuex.vuejs.org/). In addition, we also use this to keep track and modify inbox items.
+
+Essentially, Vuex has four main stages: Actions, Mutations, getters and the state itself. How to use Vuex is very simple. The components dispatches (fancy word for calling) actions. These actions can not change the state and their soul is to commit, (another fancy word for calling), mutations. As you might of guessed it by the name, mutators are the only ones allowed to mutate (modify) the state. Finally, getters are a more efficient way to access the state from anywhere in the application.
+
+For example, on first load of the virtual Assistant, the home page dispatches an action to populate the chat messages like this: `store.dispatch("emails/initializeMailObject");` This action calls our backend API and receives data to then be committed to a mutator. the mutator receives this data and populates the state with it. Once the state populated, children components of `home.vue` can access the filled stated with getters like so: `store.getters["chatMessages/getChatMessageByIdOrderedByMessagesDate"]`.
+
+See image below for visualisation of the workflow.
+
 ![Vuex Store](https://raw.githubusercontent.com/DTS-STN/Virtual-Assistant-Web-App/main/documentation/vuex.png)
 
 ## Context

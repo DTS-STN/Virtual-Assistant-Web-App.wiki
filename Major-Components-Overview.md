@@ -29,7 +29,7 @@ Components are essential for developing large applications as it allows for the 
 
 ### Non-Goals 
 
-* give lots of minute details — enough to get started, but not much more
+* give lots of minute details
 * explain what components are
 
 ## Testability, Monitoring and Alerting 

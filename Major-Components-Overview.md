@@ -46,7 +46,7 @@ We use an "atomic" file structure within this project, where bigger and more com
 
 ### Tests
 Jest unit tests for components are in the \_\_tests\_\_ folder, and are organized in a structure mirroring that of the src directory that is tested e.g. \_\_tests\_\_/components/atoms holds tests for the components in the src/components/atoms directory. We are also using [vue-test-utils](https://next.vue-test-utils.vuejs.org/guide/) for the unit tests.  
-Cypress end-t0-end tests are located in the cypress/integration directory. We have only added basic tests so far, so they do not have a more elaborate folder structure.
+Cypress end-to-end tests are located in the cypress/integration directory. We have only added basic tests so far, so they do not have a more elaborate folder structure.
 
 ### i18n
 Translation keys are located in src/locales.
@@ -75,6 +75,9 @@ This component makes use of the emails store module.
 
 ### Magic Numbers 
 The site changes to the desktop view at **640** px viewport width. This number is used in some places when checking if the site is in mobile or desktop view.
+
+### CSS/Styling
+For the most part, we try to focus 100% on styling with [Tailwind](https://tailwindcss.com/)
 
 
 ## Open Questions 

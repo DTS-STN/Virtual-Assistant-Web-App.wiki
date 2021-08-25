@@ -52,7 +52,7 @@ Cypress end-to-end tests are located in the cypress/integration directory. We ha
 Translation keys are located in src/locales.
 
 ### Vuex
-The src/store directory holds all the Vuex store information. These are subdivided into modules that relate to their respective components (e.g. emails module relates to MessageList component).
+The src/store directory holds all the Vuex store information. These are subdivided into modules that relate to their respective components (e.g. emails module relates to MessageList component). Refer to our [VA Vuex Store](https://github.com/DTS-STN/Virtual-Assistant-Web-App/wiki/VA---Vuex-Store) documentation for more information.
 
 ## Major Components
 

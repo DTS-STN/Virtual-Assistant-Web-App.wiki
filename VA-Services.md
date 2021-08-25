@@ -6,7 +6,7 @@ status of design doc:
 
 Authors: Benoit Cloutier
 
-Reviewers: Tisham Islam started reviewing this on 2021/08/25
+Reviewers: Tisham Islam reviewed this on 2021/08/25
 
 ## Overview  
 
@@ -35,21 +35,6 @@ The same will apply to a future email service.
 ### Non-Goals 
 
 * This has no value for the looks of the front-end. It also does not handle errors. In other words, if there is an error with the connection, it should simply send the error back to the Vuex and let the front-end handle it how ever it must.
-
-
-## Milestones 
-
-What are the high level checkpoints and when do we want to achieve them 
-
-`Start Date: July 24th, 2021`
-
-```
-Milestone 1 - First Successful Connection (console logs) [July 24th, 2021]
-Milestone 2 - Connecting Vuex and Services [July 25th, 2021]
-Milestone 3 - On front-end initial load, call the Services [July 26th, 2021]
-```
-
-`End Date: N/A`
 
 ## Existing Solution 
 

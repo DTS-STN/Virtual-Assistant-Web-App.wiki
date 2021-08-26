@@ -2,9 +2,9 @@
 
 | Design Doc # | Design Doc Name                                | Design Doc Status                                                             |
 | ------------ | ---------------------------------------------- | ----------------------------------------------------------------------------- |
-| 001          | Major Components Overview                      | ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)      |
-| 002          | VA Vuex Store                                  | ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)      |
-| 003          | VA Services                                    | ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow) |
+| 001          | [Major Components Overview](https://github.com/DTS-STN/Virtual-Assistant-Web-App/wiki/Major-Components-Overview)                      | ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)      |
+| 002          | [VA Vuex Store](https://github.com/DTS-STN/Virtual-Assistant-Web-App/wiki/VA---Vuex-Store)                                  | ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)      |
+| 003          | [VA Services](https://github.com/DTS-STN/Virtual-Assistant-Web-App/wiki/VA-Services)                                    | ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow) |
 
 ## Repositories
 
